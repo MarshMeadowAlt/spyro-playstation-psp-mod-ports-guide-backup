@@ -2,10 +2,6 @@
 
 ---
 
-> **Backup/clone of [MarshMeadow/spyro-playstation-psp-mod-ports-guide](https://github.com/MarshMeadow/spyro-playstation-psp-mod-ports-guide)** — mirrored copy for archival; development happens on the original repo.
-
----
-
 # spyro-playstation-psp-mod-ports-guide
 All or most old Spyro The Dragon PlayStation games ported to PSP!
 
